@@ -1,0 +1,7 @@
+# Pinned to the versions this scraper is verified against (Python 3.14).
+pandas==3.0.3
+playwright==1.60.0
+
+# One extra step after `pip install -r requirements.txt` -- download the
+# browser Playwright drives (Christie's is parsed from a real rendered page):
+#     playwright install chromium

@@ -1,0 +1,26 @@
+# --- Scraped data: never commit output CSVs ---
+christies_master.csv
+christies_review.csv
+auctions_master*.csv
+
+# --- Browser session / profile / cache (contains cookies + login data) ---
+chrome_profile/
+*_chrome_cdp/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# --- Editor / OS cruft ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Intentionally TRACKED (do not ignore): the test fixtures and the sample
+# output -- christies_page.html, live_sale_page_all.html, example_output.csv.
+# Note: running a live scrape overwrites christies_page.html (it doubles as the
+# scraper's page-capture target); `git checkout christies_page.html` restores it.
